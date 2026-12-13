@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 186" width="520" height="186">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0f3d20"/>
+      <stop offset="1" stop-color="#1b6b3a"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2c879"/>
+      <stop offset="1" stop-color="#d99a2b"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="520" height="186" rx="24" fill="url(#g)"/>
+
+  <!-- Steam wisps -->
+  <path d="M178 118 q4 -10 0 -20 q-4 -10 0 -20" stroke="#cfe8d6" stroke-width="4" fill="none" stroke-linecap="round" opacity=".7"/>
+  <path d="M190 118 q4 -10 0 -20 q-4 -10 0 -20" stroke="#cfe8d6" stroke-width="4" fill="none" stroke-linecap="round" opacity=".45"/>
+
+  <!-- Espresso cup -->
+  <rect x="138" y="128" width="62" height="42" rx="10" fill="#ffffff" opacity=".08"/>
+  <path d="M136 128 h66 a10 10 0 0 1 10 10 v6 H126 v-6 a10 10 0 0 1 10 -10 z" fill="#ffffff"/>
+  <path d="M132 144 h72 v4 a10 10 0 0 1 -10 10 h-52 a10 10 0 0 1 -10 -10 z" fill="#f2f5ef"/>
+  <ellipse cx="168" cy="146" rx="18" ry="5" fill="#241a12"/>
+  <path d="M202 138 q10 0 10 8 q0 8 -10 8" stroke="#ffffff" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <!-- Gold star accent -->
+  <path d="M168 118 l4 8 9 1 -6.5 6 1.5 9 -8 -4.5 -8 4.5 1.5 -9 -6.5 -6 9 -1 z" fill="url(#gold)"/>
+
+  <!-- Wordmark -->
+  <text x="240" y="112" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="700" fill="#ffffff" letter-spacing="1">Bar Italia</text>
+  <text x="240" y="144" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-style="italic" fill="#f2c879" letter-spacing="4">SOHO &middot; LONDON &middot; 1949</text>
+</svg>

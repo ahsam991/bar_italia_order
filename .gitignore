@@ -1,0 +1,12 @@
+# Environment / secrets
+.env
+
+# Local database (SQLite preview only; production uses MySQL on Hostinger)
+storage/*.sqlite
+storage/*.sqlite-journal
+storage/installed.lock
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.log

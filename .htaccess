@@ -1,0 +1,26 @@
+# Bar Italia Order App - Hostinger / Apache
+Options -Indexes
+DirectoryIndex index.php
+
+# Never serve secrets, code folders or docs from the browser
+<FilesMatch "(^\.env|\.md$|\.sql$|\.lock$)">
+    Require all denied
+</FilesMatch>
+RewriteEngine On
+RewriteRule (^|/)\.(?!well-known/) - [R=404,L]
+RewriteRule ^(app|database|storage)(/|$) - [R=404,L]
+
+# Basic security headers
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set Referrer-Policy "same-origin"
+</IfModule>
+
+# Cache static assets briefly (menu data itself is never cached)
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType text/css "access plus 1 day"
+    ExpiresByType application/javascript "access plus 1 day"
+    ExpiresByType image/svg+xml "access plus 7 days"
+</IfModule>
